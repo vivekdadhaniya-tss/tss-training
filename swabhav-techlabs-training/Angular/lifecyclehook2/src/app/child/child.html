@@ -1,0 +1,9 @@
+<div style="background-color: peru;">
+    <h3>Child Component</h3>
+    <ng-content></ng-content>       <!-- ng-content allows you to pass HTML from parent to child component and display it inside the child -->
+    <input type="text" [(ngModel)]="data">
+
+    <!-- ngAfterContentInit() -->
+    <!-- ngAfterViewInit() -->
+    <p #pRef>{{ data }}</p>
+</div>

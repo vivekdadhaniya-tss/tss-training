@@ -1,0 +1,85 @@
+📘 Menu-Driven Assignment on Abstract Classes in Java (Hard Level)
+🎯 Objective
+Design and implement a menu-driven Java application that enforces the use of abstract classes, runtime polymorphism, and clean object-oriented design. The goal is to evaluate the student’s ability to identify abstraction, design extensible systems, and apply business rules dynamically.
+🧠 Problem Statement: Enterprise Resource Usage & Billing System
+A large enterprise utilizes multiple types of organizational resources across various departments. Each resource follows some common rules, but differs in:
+How usage is recorded
+How usage is validated
+How cost is calculated
+How billing information is generated
+Management wants a single application that can handle all resource types in a generic and extensible manner, so that new resource types can be added in the future without changing existing business logic.
+🔧 Functional Requirements
+1️⃣ Resource Registration
+Allow the user to register a new resource.
+Common details to be captured:
+Unique Resource Identifier
+Department Name
+Base Rate
+Resource-specific details must be collected dynamically based on the type of resource selected.
+2️⃣ Usage Entry
+Allow the user to enter usage details for a registered resource.
+Usage data must:
+Be validated before acceptance
+Follow validation rules specific to the resource type
+Invalid usage entries must be rejected with appropriate messages.
+3️⃣ Cost Calculation
+The system must calculate the cost for a resource based on:
+Recorded usage
+Base rate
+Resource-specific pricing rules
+Examples of pricing rules (not limited to):
+Free usage slabs
+Minimum billing amount
+Threshold-based penalties
+Time-based or quantity-based multipliers
+4️⃣ Bill Generation
+Generate a detailed bill that includes:
+Resource Identifier
+Department Name
+Usage details
+Applied pricing rules
+Final payable amount
+The bill format and calculation logic may differ for each resource type.
+5️⃣ Resource Audit Report
+Display a consolidated audit report showing:
+All registered resources
+Their current usage status
+Last calculated cost
+The audit must work without knowing the actual type of resource.
+6️⃣ Menu Operations
+The application must repeatedly display the following menu until the user exits:
+1. Register Resource
+2. Enter Usage Details
+3. Calculate Cost
+4. Generate Bill
+5. Resource Audit Report
+6. Exit
+🧩 Mandatory Design Constraints
+🔹 Abstraction
+The system must use at least one abstract class that:
+Represents the common structure and behavior of all resources
+Contains both abstract methods and concrete methods
+Acts as a template for all resource types
+🔹 Runtime Polymorphism
+Core system logic (menu handling, billing, auditing) must:
+Interact with resources using parent-type references only
+Invoke overridden methods at runtime
+🔹 Method Responsibilities
+Each resource type must provide its own implementation for:
+Usage validation logic
+Cost calculation logic
+Bill generation logic
+🔹 Open–Closed Principle
+The system must be designed such that:
+Adding a new resource type does not require modifying existing menu logic
+Only a new subclass should be added to extend functionality
+🚫 Restrictions (Strict)
+❌ No if-else or switch statements based on resource type
+❌ No use of instanceof
+❌ No duplication of billing logic
+❌ No hardcoded pricing rules inside menu or controller logic
+⭐ Bonus Challenges (Optional)
+Introduce penalty or surcharge logic for abnormal usage
+Maintain historical billing data
+Allow recalculation of bills when usage changes
+Design the system to support future resource types without refactoring existing code

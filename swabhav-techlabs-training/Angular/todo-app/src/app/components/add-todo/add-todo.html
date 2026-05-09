@@ -1,0 +1,10 @@
+<form class="add-todo" (ngSubmit)="addTodo()">
+  <input
+    type="text"
+    name="title"
+    [(ngModel)]="title"
+    placeholder="Enter a todo"
+    autocomplete="off"
+  />
+  <button type="submit" [disabled]="!title.trim()">Add</button>
+</form>

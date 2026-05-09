@@ -1,0 +1,11 @@
+<div style="background-color: aqua;">
+    <h2>Welcome to Home Component</h2>
+    Enter Name: <input type="text" #inputRef>
+    <button (click)="sendInputData(inputRef)">Submit</button><br>   <!-- tight binding -->
+
+    <div>
+        Enter Name: <input type="text" #inputVCRef>
+        <button (click)="sendInputVCData()">Submit</button>         <!-- loose binding -->
+    </div>
+    <p>Value from ViewChild: {{name}}</p>
+</div>

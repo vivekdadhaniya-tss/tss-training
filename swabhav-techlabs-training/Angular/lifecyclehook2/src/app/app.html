@@ -1,0 +1,7 @@
+<h1>LifeCycle Hook  Demo Part 2</h1>
+
+<button (click)="showChild = !showChild">Toggle Child</button>
+
+<app-child *ngIf="showChild">
+  <h3>Inside child content</h3>
+</app-child>

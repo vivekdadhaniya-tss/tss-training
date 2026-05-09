@@ -1,0 +1,42 @@
+.todo-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 10px;
+  border-bottom: 1px solid #e5e5e5;
+  background-color: #fff;
+}
+
+.todo-item:last-of-type {
+  border-bottom: none;
+}
+
+.todo-item.completed span {
+  text-decoration: line-through;
+  opacity: 0.5;
+}
+
+.todo-item span {
+  flex: 1;
+  font-size: 1rem;
+}
+
+.actions {
+  display: flex;
+  gap: 6px;
+}
+
+.actions button:first-child {
+  background-color: #f0f0f0;
+  color: #333;
+}
+
+.actions button:last-child {
+  background-color: #ff5c5c;
+  color: #fff;
+}
+
+.edit-input {
+  flex: 1;
+  padding: 6px 10px;
+}

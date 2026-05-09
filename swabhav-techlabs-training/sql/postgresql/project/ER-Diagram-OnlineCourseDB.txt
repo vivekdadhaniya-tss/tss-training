@@ -1,0 +1,80 @@
+https://mermaid.ink/img/pako:eNqtVW1v2jAQ_iuRP9MqgUKJv1WUVVVbqHjZ1AkJec6RWE3syHY6GPDf6wRSgkkmTVo-RHHufPf4uefOW0RFAAgjkPeMhJIkC77gjnkGd7Phw3jy5mwP6_xhXDuUaAiF3CxZ4Lw-nWwfRNKIyJOdkwQO5n0Zczqb3w9HMzuk0lkAXDdFXGVxXIlWNUFCWHz5O40Er3gHBlLxWorV8heTOrJsEkKmtCSaCb7M_1i4H0fT2WQ-mI0nNnTGzb6MaiH_H3pYpyA1U3CeqvjNgFNYboBIZWEcjOeT6fCiWiKTCpqwaabjShYNa-0EoKhkaU7FycKzxOSmTmpeFqwgO_IW5amatfLt6W_Mldav4wxHk_Hz80uNWoBLEcdJjWAsLdkZT1xULYUAKjFP5a8ypTTRmU35691bHcCUbJrQnWOvwigZJonIuLbglRHrsZXWBHQkgpoqS8IVoUWRJKxA5hqyjnI3nT4-jOpOQ5RiIW86UD2nDfrKNyRkvUyIfFd2e2ZQ13mT4ffH4Q8bk4QPBr__jeBin1EqDy3BU5Hk_hcjoUhRA-lrMO52V1diWzYediKiLsaF7aOB0AjU-Tg8OlUkj48HUWe9XedHBdfE9NJF1xydS41iw_w71Mar1B4bmmhsOqg-3m5XFgQbgiiwD1CohULJAoRNN0MLGRWbqWaWqKjZAukIzOxD2HwGsCJZrBdowfdmW0r4TyGScqcUWRghvCKxMqsszak_3klfLsADkIO8QxDuukUIhLdojbDn-tdtv3Pjt_tet9vruJ0W2iDc6V33XPfW6_ttv9vu92_3LfSnSOpde27P63ld_6bju_2e77UQBMzMo5fDjVhcjPtPZKsrlA?type=png)](https://mermaid.live/edit#pako:eNqtVW1v2jAQ_iuRP9MqgUKJv1WUVVVbqHjZ1AkJec6RWE3syHY6GPDf6wRSgkkmTVo-RHHufPf4uefOW0RFAAgjkPeMhJIkC77gjnkGd7Phw3jy5mwP6_xhXDuUaAiF3CxZ4Lw-nWwfRNKIyJOdkwQO5n0Zczqb3w9HMzuk0lkAXDdFXGVxXIlWNUFCWHz5O40Er3gHBlLxWorV8heTOrJsEkKmtCSaCb7M_1i4H0fT2WQ-mI0nNnTGzb6MaiH_H3pYpyA1U3CeqvjNgFNYboBIZWEcjOeT6fCiWiKTCpqwaabjShYNa-0EoKhkaU7FycKzxOSmTmpeFqwgO_IW5amatfLt6W_Mldav4wxHk_Hz80uNWoBLEcdJjWAsLdkZT1xULYUAKjFP5a8ypTTRmU35691bHcCUbJrQnWOvwigZJonIuLbglRHrsZXWBHQkgpoqS8IVoUWRJKxA5hqyjnI3nT4-jOpOQ5RiIW86UD2nDfrKNyRkvUyIfFd2e2ZQ13mT4ffH4Q8bk4QPBr__jeBin1EqDy3BU5Hk_hcjoUhRA-lrMO52V1diWzYediKiLsaF7aOB0AjU-Tg8OlUkj48HUWe9XedHBdfE9NJF1xydS41iw_w71Mar1B4bmmhsOqg-3m5XFgQbgiiwD1CohULJAoRNN0MLGRWbqWaWqKjZAukIzOxD2HwGsCJZrBdowfdmW0r4TyGScqcUWRghvCKxMqsszak_3klfLsADkIO8QxDuukUIhLdojbDn-tdtv3Pjt_tet9vruJ0W2iDc6V33XPfW6_ttv9vu92_3LfSnSOpde27P63ld_6bju_2e77UQBMzMo5fDjVhcjPtPZKsrlA
+
+
+
+
+
+erDiagram
+
+    CATEGORY {
+        int category_id PK
+        varchar category_name
+    }
+
+    STUDENT {
+        int student_id PK
+        varchar full_name
+        varchar email
+        varchar phone
+        date date_of_birth
+        date registration_date
+    }
+
+    INSTRUCTOR {
+        int instructor_id PK
+        varchar full_name
+        varchar email
+        varchar expertise
+        int experience_years
+    }
+
+    COURSE {
+        int course_id PK
+        varchar title
+        text description
+        numeric price
+        int duration_hours
+        int category_id FK
+        int instructor_id FK
+    }
+
+    ENROLLMENT {
+        int enrollment_id PK
+        int student_id FK
+        int course_id FK
+        date enrollment_date
+        varchar status
+    }
+
+    PAYMENT {
+        int payment_id PK
+        int enrollment_id FK
+        numeric amount
+        date payment_date
+        varchar payment_method
+        varchar transaction_reference
+    }
+
+    ASSIGNMENT {
+        int assignment_id PK
+        int course_id FK
+        varchar title
+        int max_marks
+        date due_date
+    }
+
+    REVIEW {
+        int review_id PK
+        int enrollment_id FK
+        int rating
+        text comment
+        date review_date
+    }
+
+    CATEGORY ||--o{ COURSE : has
+    INSTRUCTOR ||--o{ COURSE : teaches
+    STUDENT ||--o{ ENROLLMENT : enrolls
+    COURSE ||--o{ ENROLLMENT : contains
+    ENROLLMENT ||--o{ PAYMENT : makes
+    COURSE ||--o{ ASSIGNMENT : includes
+    ENROLLMENT ||--|| REVIEW : receives

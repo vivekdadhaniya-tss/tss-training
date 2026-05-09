@@ -1,0 +1,11 @@
+<app-home></app-home>
+<input type="text">
+
+<app-search (searchTextChanged)="getSearchText($event)"></app-search>
+
+<app-filter [all]="getAllCourses()" [free]="getFreeCourses()" [paid]="getPaidCourses()" (filterChange)="onFilterChange($event)"></app-filter>
+
+<div *ngFor="let course of filteredCourses">
+  <h2>{{ course.name }}</h2>
+  <p>{{ course.description }}</p>
+</div>

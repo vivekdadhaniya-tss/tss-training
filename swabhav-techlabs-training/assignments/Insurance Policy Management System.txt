@@ -1,0 +1,21 @@
+Java Assignment: Insurance Policy Management System
+
+
+Problem Statement
+An insurance company plans to develop a console-based application to manage different types of insurance policies. Although all insurance policies share some common information, the rules for premium calculation and claim processing differ depending on the type of policy.
+You are required to design and implement this application using Object-Oriented Programming principles in Java, with special emphasis on inheritance.
+System Requirements
+The system should support multiple insurance policies. Each policy must store basic details such as policy number, policy holder name, sum assured, and policy duration (in years).
+Different types of insurance policies exist in the system:
+• Life Insurance Policy - A policy where the premium is calculated at 5% of the sum assured per year and claims are allowed only after the policy matures.
+• Health Insurance Policy - A policy where the premium is calculated at 7% of the sum assured per year. Multiple claims are allowed.
+• Vehicle Insurance Policy - A policy where the premium is calculated at 3% of the sum assured per year and claims are allowed only if the policy is currently active.
+Each policy type follows its own business rules for premium calculation and claim handling.
+Menu-Driven Operations
+The application should be menu-driven and must repeatedly display options until the user chooses to exit.
+Menu options should allow the user to:
+1. Create different types of insurance policies
+2. Calculate and display the premium for a selected policy
+3. Apply for a policy claim
+4. Display complete details of a policy
+5. Exit the application

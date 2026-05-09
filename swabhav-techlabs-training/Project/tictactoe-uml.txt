@@ -1,0 +1,78 @@
+https://mermaid.ink/img/pako:eNqVVduO2jAQ_ZXIT0k3QQQIlGiF1L12H6AIKiF1s6q8iQnWJg6yne2ylH_vJLEh4fJQHkhmPHPmnPEwbFGYRQT5KEywEHcUxxynAQtYaRtjTJmxDZgBn6sUDHMuOWXx84uBeSysgO0OwY84JQ84xBHRKc5NhnlkvBbfyjNN8IZwY10-3HPOTtMZ5pwTJitLHc1DzBicieqp-B3qm5ZyCYm51JYj_lAZrn7mnJlN5hVNTZoyaQj6SZR5S5Lk-QUUx5wqFVdlgqkDdTXgH5Jx9k7Kk3UmqKQZs41whYHrJn3NEguakSUEM5VC3nGSY0nMRkyhZC7BrSiEKxK-LaD7l5EcKh7yJDGPC8REjvHHVHGBY6Cm6cJNyqNOFGL3jahVq7VG61IoRUZDr-4GFffpWm5OGAki5yVmQ82Brjq0yrYd3HdUFPOx99dIq0nRtKsRNRg08aKQ4pYgDlocbwyhXlSxCs6swTSu0DbOJlv7X8lbNQO12a93HaRMABJ0VAUuCq8JbBRUMq-vAZPwJYzcaFS77POla2Df8xSzc4gXflYn8eZRnPU_1fejfdBBWJ4SgIbZ0UqeJr-nsx-Ps_v5vHIsnibVy93s20IBlsvJcUa1xROw2hIqjm6q1XPk1cukYvrFccq5D5gapCKkLjhgpz1rtf4eB1VomlApEtmo2BrIlzwnNgKZsETBRKX4AMkVgSFFPrxGZInzRAYI1EHaGrNfWZbqTJ7l8Qr5S5wIsPJ1BOBqW--9sCYjwm-znEnkd9slBvK36AP5Xssd9IbeoO_2B8O-5_VstEG-2211wdfrd4ednjvodHs7G32WVdutr10PAj233et4Xn_QtxGJqMz4WP1fFI_dPwBgEUE?type=png
+
+
+
+classDiagram
+
+class Main {
+    +main(String[] args)
+}
+
+class GameFacade {
+    -Board board
+    -Player player1
+    -Player player2
+    -Player currentPlayer
+    -Scanner scanner
+    +GameFacade()
+    +start()
+    -switchTurn()
+}
+
+class Board {
+    -int size
+    -Cell[][] grid
+    +Board(int size)
+    +placeMove(int position, char symbol) boolean
+    +evaluate(char symbol) GameState
+    -checkWin(char symbol) boolean
+    -isFull() boolean
+    +getMaxPosition() int
+    +print()
+}
+
+class Cell {
+    -char symbol
+    -int position
+    +Cell(int position)
+    +isEmpty() boolean
+    +setSymbol(char symbol)
+    +getSymbol() char
+    +getDisplay() char
+}
+
+class Player {
+    -String name
+    -char symbol
+    -MoveStrategy strategy
+    +Player(String name, char symbol, MoveStrategy strategy)
+    +makeMove(Board board) int
+    +getName() String
+    +getSymbol() char
+}
+
+class MoveStrategy {
+    <<interface>>
+    +getMove(Board board) int
+}
+
+class HumanMoveStrategy {
+    -Scanner scanner
+    +HumanMoveStrategy(Scanner scanner)
+    +getMove(Board board) int
+}
+
+class GameState {
+    <<enumeration>>
+    IN_PROGRESS
+    WIN
+    DRAW
+}
+
+Main --> GameFacade
+GameFacade --> Board
+GameFacade --> Player
+Board *-- Cell
+Player --> MoveStrategy
+HumanMoveStrategy ..|> MoveStrategy
+Board --> GameState

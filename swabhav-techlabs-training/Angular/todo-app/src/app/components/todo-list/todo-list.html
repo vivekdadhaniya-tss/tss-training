@@ -1,0 +1,17 @@
+<div class="todo-list">
+
+  <app-add-todo (todoAdded)="handleRefresh()"></app-add-todo>
+
+  <app-todo-item
+    *ngFor="let todo of todos; trackBy: trackByTodo"
+    [todo]="todo"
+    (refresh)="handleRefresh()">
+  </app-todo-item>
+
+  <p *ngIf="todos.length === 0">No todos yet. Add one above!</p>
+
+  <button class="clear-btn" *ngIf="todos.length" (click)="clearCompleted()">
+    Clear Completed
+  </button>
+
+</div>

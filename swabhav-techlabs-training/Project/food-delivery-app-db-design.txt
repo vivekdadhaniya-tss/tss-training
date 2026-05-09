@@ -1,0 +1,94 @@
+// Use this code at dbdiagram.io to generate an editable diagram
+
+Table users {
+  id bigint [pk, increment]
+  name varchar(100) [not null]
+  phone varchar(15) [unique, not null]
+  email varchar(255) [unique, not null]
+  password varchar(255) [not null]
+  role varchar(20) [not null, note: 'ADMIN, CUSTOMER, DELIVERY_AGENT']
+  address varchar(500)
+  is_available boolean [default: true]
+  average_rating decimal(3,2) [default: 0.00]
+  total_ratings int [default: 0]
+  total_deliveries int [default: 0]
+  created_at timestamp [default: `now()`]
+}
+
+Table categories {
+  id bigint [pk, increment]
+  name varchar(100) [unique, not null]
+  active boolean [default: true]
+  created_at timestamp [default: `now()`]
+}
+
+Table menu_items {
+  id bigint [pk, increment]
+  name varchar(200) [unique, not null]
+  price decimal(10,2) [not null]
+  category_id bigint [ref: > categories.id]
+  available boolean [default: true]
+  created_at timestamp [default: `now()`]
+}
+
+Table carts {
+  id bigint [pk, increment]
+  customer_id bigint [unique, ref: > users.id]
+  created_at timestamp [default: `now()`]
+  updated_at timestamp [default: `now()`]
+}
+
+Table cart_items {
+  id bigint [pk, increment]
+  cart_id bigint [ref: > carts.id]
+  menu_item_id bigint [ref: > menu_items.id]
+  menu_item_name varchar(200)
+  price_at_add_time decimal(10,2)
+  quantity int [not null]
+  
+  Indexes {
+    (cart_id, menu_item_id) [unique]
+  }
+}
+
+Table orders {
+  id bigint [pk, increment]
+  order_number varchar(30) [unique, not null]
+  customer_id bigint [ref: > users.id]
+  sub_total decimal(10,2)
+  discount_amount decimal(10,2)
+  tax_amount decimal(10,2)
+  delivery_fee decimal(10,2)
+  final_amount decimal(10,2)
+  status varchar(30) [default: 'CREATED']
+  created_at timestamp [default: `now()`]
+  updated_at timestamp [default: `now()`]
+  delivered_at timestamp
+}
+
+Table order_items {
+  id bigint [pk, increment]
+  order_id bigint [ref: > orders.id]
+  menu_item_id bigint [ref: > menu_items.id]
+  menu_item_name varchar(200)
+  price_at_purchase decimal(10,2)
+  quantity int
+}
+
+Table payments {
+  id bigint [pk, increment]
+  order_id bigint [ref: > orders.id]
+  amount decimal(10,2)
+  mode varchar(20) [note: 'CASH, UPI']
+  status varchar(20) [default: 'PENDING']
+  created_at timestamp [default: `now()`]
+  paid_at timestamp
+}
+
+Table delivery_assignments {
+  id bigint [pk, increment]
+  order_id bigint [unique, ref: > orders.id]
+  agent_id bigint [ref: > users.id]
+  assigned_at timestamp [default: `now()`]
+  delivered_at timestamp
+}

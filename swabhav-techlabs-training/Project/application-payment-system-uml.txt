@@ -1,0 +1,76 @@
+https://mermaid.ink/img/pako:eNqlVdFumzAU_RXrSpVSjSIISSAoi1Sl27SHSlWnaVLFiws3gAQ2so20LMu_zwGalNUNaesHjO1zzr0-14YtxDxBCCEuqJQ3OU0FLSMWsYsL8tnYmqXrR6kEjRX5qh9cbE7iI9aIk-uqKvKYqpyzjka2ESO6LRY5UyjWNMblsp36FAukCp9xRpfPFW54SXMtvTvqf1nxskQR43_q75D6RsucpR_RMWx28de2XyT5OrKXwxklOcqQp0zeVpSWdaomGWVJgXd0UyJTo66_RZXxxCIJrx8LvDSX5ODhmyVaG97Df7m1fgVeRbQhhy3vopMf-i4oTM-7Bb2UT5ldCR6jlBo_MvmyEpjkakXFQWSI8fPu-7nQX7QoUA2j-5tpzDvmZVzWSRjn24jDnt9j0dRLZnklBww33Kyrq6XhyIekvdrSdCT2lH7CIaklSrAgFXkCoRI1WqCPlIbrITSuRaAyLDGCUL8muKZ1oSLQtmlaRdkD5-UTU_A6zSBc00LqUV0lOpPuS3yAIEtQrHjNFIRBowDhFn5D6Hr2xHOCie_508ncD8YWbPRsYHszbzyeOd48mPq-N9tZ8KeJ6diB6zmOO3ank6k_d2eeBfuKcXHb_Qn23e4f5yMLuA?type=png)](https://mermaid.live/edit#pako:eNqlVdFumzAU_RXrSpVSjSIISSAoi1Sl27SHSlWnaVLFiws3gAQ2so20LMu_zwGalNUNaesHjO1zzr0-14YtxDxBCCEuqJQ3OU0FLSMWsYsL8tnYmqXrR6kEjRX5qh9cbE7iI9aIk-uqKvKYqpyzjka2ESO6LRY5UyjWNMblsp36FAukCp9xRpfPFW54SXMtvTvqf1nxskQR43_q75D6RsucpR_RMWx28de2XyT5OrKXwxklOcqQp0zeVpSWdaomGWVJgXd0UyJTo66_RZXxxCIJrx8LvDSX5ODhmyVaG97Df7m1fgVeRbQhhy3vopMf-i4oTM-7Bb2UT5ldCR6jlBo_MvmyEpjkakXFQWSI8fPu-7nQX7QoUA2j-5tpzDvmZVzWSRjn24jDnt9j0dRLZnklBww33Kyrq6XhyIekvdrSdCT2lH7CIaklSrAgFXkCoRI1WqCPlIbrITSuRaAyLDGCUL8muKZ1oSLQtmlaRdkD5-UTU_A6zSBc00LqUV0lOpPuS3yAIEtQrHjNFIRBowDhFn5D6Hr2xHOCie_508ncD8YWbPRsYHszbzyeOd48mPq-N9tZ8KeJ6diB6zmOO3ank6k_d2eeBfuKcXHb_Qn23e4f5yMLuA
+
+
+classDiagram
+
+%% ======================
+%% Abstract Factory
+%% ======================
+
+class ApplicationFactory {
+    <<interface>>
+    +createApplication() ApplicationDomain
+}
+
+class ECommerceFactory {
+    +createApplication() ApplicationDomain
+}
+
+class GamingFactory {
+    +createApplication() ApplicationDomain
+}
+
+ApplicationFactory <|.. ECommerceFactory
+ApplicationFactory <|.. GamingFactory
+
+%% ======================
+%% Application Domain
+%% ======================
+
+class ApplicationDomain {
+    <<interface>>
+    +handlePayment(PaymentMethod, double)
+}
+
+class ECommerce {
+    +handlePayment(PaymentMethod, double)
+}
+
+class Gaming {
+    +handlePayment(PaymentMethod, double)
+}
+
+ApplicationDomain <|.. ECommerce
+ApplicationDomain <|.. Gaming
+
+%% ======================
+%% Payment Strategy
+%% ======================
+
+class PaymentMethod {
+    <<interface>>
+    +processPay(double)
+}
+
+class CreditCard {
+    +processPay(double)
+}
+
+class UPI {
+    +processPay(double)
+}
+
+class Wallet {
+    +processPay(double)
+}
+
+PaymentMethod <|.. CreditCard
+PaymentMethod <|.. UPI
+PaymentMethod <|.. Wallet
+
+%% ======================
+%% Relationships
+%% ======================
+
+ApplicationFactory --> ApplicationDomain : creates
+ApplicationDomain --> PaymentMethod : uses

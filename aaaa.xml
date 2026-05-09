@@ -1,0 +1,11 @@
+﻿<!DOCTYPE html>
+<html>
+<body>
+
+<h2>XMLHttpRequest</h2>
+
+<div id="demo">
+<button type="button" onclick="loadXMLDoc()">Change Content</button>
+</div>
+</body>
+</html>

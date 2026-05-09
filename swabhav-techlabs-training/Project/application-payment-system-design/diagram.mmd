@@ -1,0 +1,73 @@
+classDiagram
+
+%% ======================
+%% Abstract Factory
+%% ======================
+
+    class ApplicationFactory {
+        <<interface>>
+        +createApplication() ApplicationDomain
+    }
+
+    class ECommerceFactory {
+        +createApplication() ApplicationDomain
+    }
+
+    class GamingFactory {
+        +createApplication() ApplicationDomain
+    }
+
+    ApplicationFactory <|.. ECommerceFactory
+    ApplicationFactory <|.. GamingFactory
+
+%% ======================
+%% Application Domain
+%% ======================
+
+    class ApplicationDomain {
+        <<interface>>
+        +handlePayment(PaymentMethod, double)
+    }
+
+    class ECommerce {
+        +handlePayment(PaymentMethod, double)
+    }
+
+    class Gaming {
+        +handlePayment(PaymentMethod, double)
+    }
+
+    ApplicationDomain <|.. ECommerce
+    ApplicationDomain <|.. Gaming
+
+%% ======================
+%% Payment Strategy
+%% ======================
+
+    class PaymentMethod {
+        <<interface>>
+        +processPay(double)
+    }
+
+    class CreditCard {
+        +processPay(double)
+    }
+
+    class UPI {
+        +processPay(double)
+    }
+
+    class Wallet {
+        +processPay(double)
+    }
+
+    PaymentMethod <|.. CreditCard
+    PaymentMethod <|.. UPI
+    PaymentMethod <|.. Wallet
+
+%% ======================
+%% Relationships
+%% ======================
+
+    ApplicationFactory --> ApplicationDomain : creates
+    ApplicationDomain --> PaymentMethod : uses

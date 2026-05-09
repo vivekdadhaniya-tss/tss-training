@@ -1,0 +1,65 @@
+<div>
+  <h1>Binding Demo</h1>
+</div>
+
+
+<div>
+  <!-- 1. Interpolation (one way binding) -->
+  <p>This is {{batch}} Batch.</p>
+</div>
+
+
+<div>
+  <!-- 2. Property Binding (one way binding) -->
+  <img [src]="image" alt="Angular Logo"> <br>
+</div>
+
+
+<div>
+  <!-- 3. Event Binding (one way binding) -->
+  <!-- <button type="submit" (click)="doWork()">Click Me</button> -->
+  <!-- <input type="text" (blur)="doWork()"> -->
+  <input type="text" (input)="doWork()">
+</div>
+
+
+<div>
+  <!-- 4. Two Way Binding -->
+  <input type="text" (blur)="twoWayFunction()" [(ngModel)]="data">
+  <p>You entered: {{data}}</p>
+</div>
+
+
+
+
+<br><hr><br>
+<div>
+  <h1>Directives Demo</h1>
+</div>
+
+
+<div *ngIf="isTrue!=''; else elseBlock">
+  <h3>ngIf Directive</h3>
+</div>
+<ng-template #elseBlock>
+  <h3>ngElse block</h3>
+</ng-template>
+
+<!-- [ngStyle]="{property: condition ? 'trueValue' : 'falseValue'}" -->
+<!-- <div *ngFor="let no of playerJrsy">
+  <div [ngStyle]="{'background-color': no%2==0?'green':'red', 'color': 'white'}">
+    {{no}}
+  </div>
+</div> -->
+
+<div *ngFor="let no of playerJrsy">
+  <div [ngClass]="{'evenNumber': no%2==0, 'oddNumber': no%2!=0}">
+    {{no}}
+  </div>
+</div>
+
+
+<!-- <app-home></app-home> -->
+
+<app-home #ref></app-home>
+{{ref.name}}

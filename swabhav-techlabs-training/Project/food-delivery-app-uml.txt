@@ -1,0 +1,525 @@
+https://mermaid.ink/img/pako:eNq1W-tv2zgS_1cE3Rd3axdN0zbXoCig2k7XuMT2-rFA73IoFImxdZUlrx5pfF3nb78hxfdDttu9fEgkckjO_GY4nBkx3_0oj5F_6UdpWJaDJFwV4eY2I2_eVZ7H_bBCq7zYed9vMw9-3r9HWb1BRVglefbhQ9P4-_BT8zCejL_wl8FsNP7HnD4P5_PhbHGb7dnkkyJGxbwKq7psnbs_GwaL4aB5mV4HffYczOejT2P2NlkuvlxNZl8Gw-vR78PZZ7YseWNE_WDcH15f41fOxzTcbVBW3aBqncftnATzX5un5XRkznCELKPxaDES0syX_T7g0rxcBSOVsVmeotbZgsHNaExZW84Xk5vhTJH685fg03DcYM4mXZaoEJOGd2VVhFHFZvxbklVeEtOXeVUk2crLwg1SW7brPNOa0CZMUo0K1vuWF2y26zwK0wFY0yLZIC8qEDzGQdX0Pl-hCsvbeUbEpo0lqqZ0ko426TPvIWeM4sGjGIYC96JlDGxDWzNONE8x75b2IRbARs8YEF1cQ0G8STKGpiECJ-vXZZVvBO49KksYxwUqS9rYD4vKA10kDwg_0tbrpKyeyFZ58nL851dogO3YBhs0Bnwe6BLTPYclyWQd8ruZUYdyIi0DoyUOJJkGKIUFil2wAsvngt3lwEWYeeEDgBneMY56cV7Di4fNl2Hbw6ZW5RXYRDNVgso2oZIyYJNCB11IGkCmhp5mKdGxUJdQrATsS0xq8K7gUvIlFFl0Gn01i5BsCEBJNuP7P3u9xpLkBmYzcpuCudjS2EuPKrTRzYvx1TP2MdPHtkgiJKkDloy-0nfF90f0Qdtv-l5xbTm8jEU1c7ycvm3ZmtAusyAgJotIIukqaFaTJdQpmnW5wHo358AKgUKN_qjDtOxM7v6DosrLdbtch-W6D8crk3GvKm2OwiJaz1BZp2ILYbbAK1RhXYQZwKzqUPSMDW2Kvpm8z-jIe2ol-oysXZqvRfUuy-GbZi5MiGxLSRJd0zNFFovdzDSBLCZ0xaWyjL-SRLN0t1tai90GirAW5TbOVduOxNeO680d3tQcuIjuc64Wh_6FF8YSPXkJ_C5VnZT1HXE_amuclFFeM9xZaxU-amTUt1whzarukyxMg400hRy4leQP7RhlgCAIDhAkqwwOd-ynhARt57_WS7lR44OJANCmTQ6k287MPgxmqRxyBF7JR1FQLWYwoMjaDp3w0TZAYGwzZQG01VdioKFDQl-ySBVxIKO6kPBhgGNpZbAN_lqISgkQzep0L8rR0ezQODEBKmGUxiwSZKal6tQyhKb5mscAgdQ0Z51QR9dh5w7eCZxO85aiAcV72A70E1y47KaDalrDOROWssOGgyurkmr317jSqbqOxX5_o-tZvCVNn3Rpt02zLqzpRqmsoeyj1KRuQ_6oXTYH1p6ibMLi67yOIgjZO4qucccVHAko7uix9JQJYQGt3Z85PUEjE3QoMlo8hSLoUY5AUopwmkpk0hJT8viZpB608SbcAvpZLZ9idPs80RC61PMBgkt5amoH-QFZ2JYc3AAH0A7M6AkD9_2MKS1xaHjRk4ZDISjlREVEJyJMMXzsuUbZsQJmTToopxqKf1G0SnJTZgc8nY14jkLaJZMRAczh8AXnpLixYx3f9QznZzRhdXQ92eV1PdnHKSAUaJM_ILKgMbNCGAE0hbGhXfFAUg43W-LeDOsj9CzQ4HbUewjTJIatJ8SWEcjQN_EmM8HHcY_qFFWKinAVQNGWGhjhVFtTWWt0BKZBTOLWP7v1vV8gN731f4EncXRdMhU3sfARhJLwOjXPcC-pM-EmKFPiJ8LVpVJGsdJyHoBYLatYCxwztM3LpFLKoAA7Ku7DCLHi2fMyhE2vFkZC_PuZnrkTaohM4o87cG6NX4XIbouLeyx-J_1BmjL4lSmeZBqWjZCespUeAg9UIWVVHn40Yo-yG9ggxe6A-MSxE-FKMthF_v7PFy8OzalFPidgrRSxyIuCrXzAmtHDIcBZyUuaUMox1NzNPURJPvTczjaMqegQ8w69OSAk-srpwbqnu9KlJ63TiNRO0BCL7Wgwx4MSfQ_oMZ9VOT-rUbr2kwU2p2QEOMpWA51JqoBndNtiqhMQtJ6KFnd9jDv5uBs-gms0wxeNtiSFqY87mfAr2jV1dwKlWP7JjrVJ4PQ9TWzyCKNKpZcfpIa22oAkChNINTqzDlDUZqNQv5qcoDNSsq1LbJH48TQNke8Q8lcVYxIJZtzzfwDYLi-BFotV8uq1C061TzpVaRUA5MPltlYoITWJ6hTIeClB8fcs_OLMXwEtI-Uss9LCGkxinaexvTgm17dOXnec66uePMUUFRE4DThQTxRgyweevLKhCqJAGUQXjRDYRWHKYxwix1gA-N2Okt1boms63WK3RbZPdH1IarQCw18x7XI6cpQt6m3CShY_t5COEwFWEsdBITgTkAd1tZ6j4gEyoza4C7QCH4EKnjRIZwRPusi3X_5GHJToo99KeQP9wql4MLYKbvqJFcjX8SLHn-mkydN8lWSd1qGMfm9BZ7TZplyhmn-rNZcG42VcCfjaVGY2cYQWmqqi5SutdlxEOawADp9N3fZJ95QcAZOnaTvh3iGXgp8rJwj18J9Q_1ajGonvSM36pFFJMBS4LasLyEcZYBChIxCHpfDNCkRHqEAaW1-dV5WYVtKu8mITVrCMdzWZ3QSLBb6YARNoLNETU59Oy4eOEGCbwltjMWpe0jW87VZ9V9OmxvQUvVnC7K5nzXG1giiZd1JXgAW3UHceow7jlfNDI6Iwi1BT6jpEygqucrrRljsw-lKkfUckfc3m4VVDKwGbtuX7Q-s4VT8J04DB0N5mRoq96llgrid-x_jBH9jrRtAQaw1HfpuswscZ0Jsfndg8nYMrSYm0stvI3tSBM4OYI_ZmkeMvBnSA7FvMzVlypszQXF1RUaOZkW7NJFSKKGQRzWlt-eoxx1Yc2yuZrVlrvXWXQFsHNmVcaaBZW1E3vyDlOZBKbu5_2MliVOnObPl9q6OoAShc-icVaJ2Lrih14qqoIkMD1Q8NbcBqGdpeCWdfUBzlK7buk1I9YKuV7uWaqM9xy8Y6NeUEN1m1aJVEKHbvtGxlP1mrBYW1QKDUFpSNZV1CrSgcsauab5AkVLYXFQAR_NZWV2gsGVOV7rKBMcmRpQOVCVvxwuSGsPJxR-74SWG8wVnDuHK0HA5dWQB52rAxenQM7VgNSFLfiTmDrPgmYSuNM0bPSHq9D55eUbFF3pjOWWQ3ogBMbZR6rVT62lai0xYeGCe-5YDDhJZ6qn33YmJ7FU9Xlk0kHt3Hn5psIBcXuAII-JKI3fpYzoezL6OBtW82nC-C5SwYL1wU5Ea2q3MyG7jnngafb-SxzzOwWSyG9n0cNzuvPOFOcUlIbW-5j4C7bVcZ9nK6ta2rZZWIvTCH6Byg9MpIdhQjkVNAaLTZVtq3_QEJ7XQS8zoU7tap9DsUzfuUpGKZSsxPigLAfRTVhqLIi5tyZblftia5oTYJ9oebJKMP-P6SIsxyOnLxKEEXbLdpEpGr_bxGBb6Tcfyvf3thsSotN4XIreF-nlXgQFPpxqF5JBV6i-SvGE0tnpWbfrQ7l17YSV_hC-aynruedExJH603YQapgBofGd0iZFA_eCfom3SAmT083ZK6bKmsQmDLFiwQs9zPgvIBdHpauL1VXk_V1AlYY1ScSONOjHOQxUEcL3LyLwLGjQ5jyBFk0RpFX_P6mNmU_zBwku8dH-N_QBV69ShW338IYnYrkFrfgZpIjxQ31HLIMUNEKeQQNeZpWuT3SYraaAmquuNQz06Oio1sKXsJG8FEgd-yf44mmmo7xkFmYdxlL-bSbZQD3UpkR40JNPFNApNjk8bBgd_1V0US-5dVUaOuD5PAkQCvPrH5W79aow269S_hMUb3YZ1Wtz5oF4Ztw-yfeb5hI4u8Xq39y_swLeGtySLp__lxEpTFmEnwhf7lm3dkCv_yu__oX15cvHjz97NXby9evnrz-vzs3UXX3_mXZy_PXrw-f3X-6vX5-duzt-_enu-7_n_Joi9fXJy9BPLXF2dn785ev3z7quujGEdZN_QfDfGf_f8A8Y2-tA?type=png)](https://mermaid.live/edit#pako:eNq1W-tv2zgS_1cE3Rd3axdN0zbXoCig2k7XuMT2-rFA73IoFImxdZUlrx5pfF3nb78hxfdDttu9fEgkckjO_GY4nBkx3_0oj5F_6UdpWJaDJFwV4eY2I2_eVZ7H_bBCq7zYed9vMw9-3r9HWb1BRVglefbhQ9P4-_BT8zCejL_wl8FsNP7HnD4P5_PhbHGb7dnkkyJGxbwKq7psnbs_GwaL4aB5mV4HffYczOejT2P2NlkuvlxNZl8Gw-vR78PZZ7YseWNE_WDcH15f41fOxzTcbVBW3aBqncftnATzX5un5XRkznCELKPxaDES0syX_T7g0rxcBSOVsVmeotbZgsHNaExZW84Xk5vhTJH685fg03DcYM4mXZaoEJOGd2VVhFHFZvxbklVeEtOXeVUk2crLwg1SW7brPNOa0CZMUo0K1vuWF2y26zwK0wFY0yLZIC8qEDzGQdX0Pl-hCsvbeUbEpo0lqqZ0ko426TPvIWeM4sGjGIYC96JlDGxDWzNONE8x75b2IRbARs8YEF1cQ0G8STKGpiECJ-vXZZVvBO49KksYxwUqS9rYD4vKA10kDwg_0tbrpKyeyFZ58nL851dogO3YBhs0Bnwe6BLTPYclyWQd8ruZUYdyIi0DoyUOJJkGKIUFil2wAsvngt3lwEWYeeEDgBneMY56cV7Di4fNl2Hbw6ZW5RXYRDNVgso2oZIyYJNCB11IGkCmhp5mKdGxUJdQrATsS0xq8K7gUvIlFFl0Gn01i5BsCEBJNuP7P3u9xpLkBmYzcpuCudjS2EuPKrTRzYvx1TP2MdPHtkgiJKkDloy-0nfF90f0Qdtv-l5xbTm8jEU1c7ycvm3ZmtAusyAgJotIIukqaFaTJdQpmnW5wHo358AKgUKN_qjDtOxM7v6DosrLdbtch-W6D8crk3GvKm2OwiJaz1BZp2ILYbbAK1RhXYQZwKzqUPSMDW2Kvpm8z-jIe2ol-oysXZqvRfUuy-GbZi5MiGxLSRJd0zNFFovdzDSBLCZ0xaWyjL-SRLN0t1tai90GirAW5TbOVduOxNeO680d3tQcuIjuc64Wh_6FF8YSPXkJ_C5VnZT1HXE_amuclFFeM9xZaxU-amTUt1whzarukyxMg400hRy4leQP7RhlgCAIDhAkqwwOd-ynhARt57_WS7lR44OJANCmTQ6k287MPgxmqRxyBF7JR1FQLWYwoMjaDp3w0TZAYGwzZQG01VdioKFDQl-ySBVxIKO6kPBhgGNpZbAN_lqISgkQzep0L8rR0ezQODEBKmGUxiwSZKal6tQyhKb5mscAgdQ0Z51QR9dh5w7eCZxO85aiAcV72A70E1y47KaDalrDOROWssOGgyurkmr317jSqbqOxX5_o-tZvCVNn3Rpt02zLqzpRqmsoeyj1KRuQ_6oXTYH1p6ibMLi67yOIgjZO4qucccVHAko7uix9JQJYQGt3Z85PUEjE3QoMlo8hSLoUY5AUopwmkpk0hJT8viZpB608SbcAvpZLZ9idPs80RC61PMBgkt5amoH-QFZ2JYc3AAH0A7M6AkD9_2MKS1xaHjRk4ZDISjlREVEJyJMMXzsuUbZsQJmTToopxqKf1G0SnJTZgc8nY14jkLaJZMRAczh8AXnpLixYx3f9QznZzRhdXQ92eV1PdnHKSAUaJM_ILKgMbNCGAE0hbGhXfFAUg43W-LeDOsj9CzQ4HbUewjTJIatJ8SWEcjQN_EmM8HHcY_qFFWKinAVQNGWGhjhVFtTWWt0BKZBTOLWP7v1vV8gN731f4EncXRdMhU3sfARhJLwOjXPcC-pM-EmKFPiJ8LVpVJGsdJyHoBYLatYCxwztM3LpFLKoAA7Ku7DCLHi2fMyhE2vFkZC_PuZnrkTaohM4o87cG6NX4XIbouLeyx-J_1BmjL4lSmeZBqWjZCespUeAg9UIWVVHn40Yo-yG9ggxe6A-MSxE-FKMthF_v7PFy8OzalFPidgrRSxyIuCrXzAmtHDIcBZyUuaUMox1NzNPURJPvTczjaMqegQ8w69OSAk-srpwbqnu9KlJ63TiNRO0BCL7Wgwx4MSfQ_oMZ9VOT-rUbr2kwU2p2QEOMpWA51JqoBndNtiqhMQtJ6KFnd9jDv5uBs-gms0wxeNtiSFqY87mfAr2jV1dwKlWP7JjrVJ4PQ9TWzyCKNKpZcfpIa22oAkChNINTqzDlDUZqNQv5qcoDNSsq1LbJH48TQNke8Q8lcVYxIJZtzzfwDYLi-BFotV8uq1C061TzpVaRUA5MPltlYoITWJ6hTIeClB8fcs_OLMXwEtI-Uss9LCGkxinaexvTgm17dOXnec66uePMUUFRE4DThQTxRgyweevLKhCqJAGUQXjRDYRWHKYxwix1gA-N2Okt1boms63WK3RbZPdH1IarQCw18x7XI6cpQt6m3CShY_t5COEwFWEsdBITgTkAd1tZ6j4gEyoza4C7QCH4EKnjRIZwRPusi3X_5GHJToo99KeQP9wql4MLYKbvqJFcjX8SLHn-mkydN8lWSd1qGMfm9BZ7TZplyhmn-rNZcG42VcCfjaVGY2cYQWmqqi5SutdlxEOawADp9N3fZJ95QcAZOnaTvh3iGXgp8rJwj18J9Q_1ajGonvSM36pFFJMBS4LasLyEcZYBChIxCHpfDNCkRHqEAaW1-dV5WYVtKu8mITVrCMdzWZ3QSLBb6YARNoLNETU59Oy4eOEGCbwltjMWpe0jW87VZ9V9OmxvQUvVnC7K5nzXG1giiZd1JXgAW3UHceow7jlfNDI6Iwi1BT6jpEygqucrrRljsw-lKkfUckfc3m4VVDKwGbtuX7Q-s4VT8J04DB0N5mRoq96llgrid-x_jBH9jrRtAQaw1HfpuswscZ0Jsfndg8nYMrSYm0stvI3tSBM4OYI_ZmkeMvBnSA7FvMzVlypszQXF1RUaOZkW7NJFSKKGQRzWlt-eoxx1Yc2yuZrVlrvXWXQFsHNmVcaaBZW1E3vyDlOZBKbu5_2MliVOnObPl9q6OoAShc-icVaJ2Lrih14qqoIkMD1Q8NbcBqGdpeCWdfUBzlK7buk1I9YKuV7uWaqM9xy8Y6NeUEN1m1aJVEKHbvtGxlP1mrBYW1QKDUFpSNZV1CrSgcsauab5AkVLYXFQAR_NZWV2gsGVOV7rKBMcmRpQOVCVvxwuSGsPJxR-74SWG8wVnDuHK0HA5dWQB52rAxenQM7VgNSFLfiTmDrPgmYSuNM0bPSHq9D55eUbFF3pjOWWQ3ogBMbZR6rVT62lai0xYeGCe-5YDDhJZ6qn33YmJ7FU9Xlk0kHt3Hn5psIBcXuAII-JKI3fpYzoezL6OBtW82nC-C5SwYL1wU5Ea2q3MyG7jnngafb-SxzzOwWSyG9n0cNzuvPOFOcUlIbW-5j4C7bVcZ9nK6ta2rZZWIvTCH6Byg9MpIdhQjkVNAaLTZVtq3_QEJ7XQS8zoU7tap9DsUzfuUpGKZSsxPigLAfRTVhqLIi5tyZblftia5oTYJ9oebJKMP-P6SIsxyOnLxKEEXbLdpEpGr_bxGBb6Tcfyvf3thsSotN4XIreF-nlXgQFPpxqF5JBV6i-SvGE0tnpWbfrQ7l17YSV_hC-aynruedExJH603YQapgBofGd0iZFA_eCfom3SAmT083ZK6bKmsQmDLFiwQs9zPgvIBdHpauL1VXk_V1AlYY1ScSONOjHOQxUEcL3LyLwLGjQ5jyBFk0RpFX_P6mNmU_zBwku8dH-N_QBV69ShW338IYnYrkFrfgZpIjxQ31HLIMUNEKeQQNeZpWuT3SYraaAmquuNQz06Oio1sKXsJG8FEgd-yf44mmmo7xkFmYdxlL-bSbZQD3UpkR40JNPFNApNjk8bBgd_1V0US-5dVUaOuD5PAkQCvPrH5W79aow269S_hMUb3YZ1Wtz5oF4Ztw-yfeb5hI4u8Xq39y_swLeGtySLp__lxEpTFmEnwhf7lm3dkCv_yu__oX15cvHjz97NXby9evnrz-vzs3UXX3_mXZy_PXrw-f3X-6vX5-duzt-_enu-7_n_Joi9fXJy9BPLXF2dn785ev3z7quujGEdZN_QfDfGf_f8A8Y2-tA
+
+
+
+
+
+classDiagram
+class FoodCategory {
+    <<enumeration>>
+    VEG
+    NON_VEG
+    DRINKS
+    DESSERT
+}
+class OrderStatus {
+    <<enumeration>>
+    CREATED
+    PLACED
+    ASSIGNED
+    OUT_FOR_DELIVERY
+    DELIVERED
+    CANCELLED
+}
+class PaymentMethod {
+    <<enumeration>>
+    CASH
+    UPI
+}
+class PaymentStatus {
+    <<enumeration>>
+    INITIATED
+    SUCCESS
+    FAILED
+}
+class Role {
+    <<enumeration>>
+    ADMIN
+    CUSTOMER
+    DELIVERY_AGENT
+}
+
+class User {
+    <<abstract>>
+    #int id
+    #String name
+    #String phone
+    #String email
+    #String password
+    #LocalDateTime createdAt
+    +getRole() Role
+    +setPassword(String password) void
+    +getId() int
+    +getName() String
+    +getPhone() String
+    +getEmail() String
+    +getPassword() String
+}
+class Admin {
+    +getRole() Role
+}
+class Customer {
+    -String address
+    -Cart activeCart
+    -List~Order~ orderHistory
+    +getRole() Role
+    +getActiveCart() Cart
+    +addOrder(Order order) void
+    +getOrderHistory() List~Order~
+}
+class DeliveryAgent {
+    -boolean available
+    -double rating
+    -int totalDeliveries
+    +getRole() Role
+    +isAvailable() boolean
+    +getRating() double
+    +getTotalDeliveries() int
+    +setAvailable(boolean available) void
+    +setRating(double rating) void
+    +setTotalDeliveries(int totalDeliveries) void
+}
+User <|-- Admin
+User <|-- Customer
+User <|-- DeliveryAgent
+
+class FoodItem {
+    -String id
+    -String name
+    -double price
+    -int stock
+    -FoodCategory category
+    +getId() String
+    +getName() String
+    +getPrice() double
+    +getStock() int
+    +getCategory() FoodCategory
+    +setName(String name) void
+    +setPrice(double price) void
+    +setStock(int stock) void
+    +setCategory(FoodCategory category) void
+    +equals(Object o) boolean
+    +hashCode() int
+}
+
+class FoodSearchResult {
+    -int restaurantId
+    -String restaurantName
+    -double restaurantRating
+    -String foodItemId
+    -String foodItemName
+    -FoodCategory category
+    -double price
+    -int availableStock
+    +getRestaurantId() int
+    +getRestaurantName() String
+    +getRestaurantRating() double
+    +getFoodItemId() String
+    +getFoodItemName() String
+    +getCategory() FoodCategory
+    +getPrice() double
+    +getAvailableStock() int
+}
+
+class Order {
+    -String orderNumber
+    -int customerId
+    -int restaurantId
+    -List~OrderItem~ items
+    -double subTotal
+    -double discount
+    -double tax
+    -double deliveryFee
+    -double finalAmount
+    -OrderStatus status
+    -Integer assignedAgentId
+    -LocalDateTime createdAt
+    -LocalDateTime deliveredAt
+    +getOrderNumber() String
+    +getCustomerId() int
+    +getRestaurantId() int
+    +getItems() List~OrderItem~
+    +getSubTotal() double
+    +getDiscount() double
+    +getTax() double
+    +getDeliveryFee() double
+    +getFinalAmount() double
+    +getStatus() OrderStatus
+    +getAssignedAgentId() Integer
+    +getCreatedAt() LocalDateTime
+    +getDeliveredAt() LocalDateTime
+    +setSubTotal(double subTotal) void
+    +setDiscount(double discount) void
+    +setTax(double tax) void
+    +setDeliveryFee(double deliveryFee) void
+    +setFinalAmount(double finalAmount) void
+    +setStatus(OrderStatus status) void
+    +setAssignedAgentId(Integer assignedAgentId) void
+    +setDeliveredAt(LocalDateTime deliveredAt) void
+}
+
+class OrderItem {
+    -String foodItemId
+    -String foodItemName
+    -double priceAtPurchase
+    -int quantity
+    +getFoodItemId() String
+    +getFoodItemName() String
+    +getPriceAtPurchase() double
+    +getQuantity() int
+}
+
+class Payment {
+    -String paymentId
+    -String orderNumber
+    -double amount
+    -PaymentMethod method
+    -PaymentStatus status
+    -LocalDateTime createdAt
+    +markSuccess() void
+    +markFailed() void
+    +getPaymentId() String
+    +getOrderNumber() String
+    +getAmount() double
+    +getMethod() PaymentMethod
+    +getStatus() PaymentStatus
+    +getCreatedAt() LocalDateTime
+}
+
+class Restaurant {
+    -int id
+    -String name
+    -boolean active
+    -Map menu
+    -List~Integer~ ratings
+    -int totalOrders
+    +getId() int
+    +getName() String
+    +isActive() boolean
+    +getMenu() Map
+    +getRatings() List~Integer~
+    +getTotalOrders() int
+    +setName(String name) void
+    +setActive(boolean active) void
+    +setMenu(Map menu) void
+    +setRatings(List~Integer~ ratings) void
+    +setTotalOrders(int totalOrders) void
+    +equals(Object o) boolean
+    +hashCode() int
+}
+
+class Cart {
+    -Customer customer
+    -Restaurant restaurant
+    -List~OrderItem~ items
+    +addItem(Restaurant restaurant, String foodItemId, String foodItemName, double price, int quantity) void
+    +removeItem(String foodItemId) void
+    +clear() void
+    +getSubTotal() double
+    +isEmpty() boolean
+    +getTotalItems() int
+    -validateRestaurant(Restaurant newRestaurant) void
+    -validateQuantity(int quantity) void
+    +getCustomer() Customer
+    +getRestaurant() Restaurant
+    +getItems() List~OrderItem~
+}
+Cart "1" *-- "*" OrderItem : items
+Order "1" *-- "*" OrderItem : items
+Restaurant "1" *-- "*" FoodItem : menu
+Customer "1" *-- "1" Cart : activeCart
+Customer "1" *-- "*" Order : orderHistory
+
+class DeliveryAgentRepository {
+    <<interface>>
+    +save(DeliveryAgent agent) DeliveryAgent
+    +findById(int id) Optional
+    +findAll() List~DeliveryAgent~
+    +findAvailableAgents() List~DeliveryAgent~
+    +deleteById(int id) void
+}
+class InMemoryDeliveryAgentRepository {
+    -Map agents
+}
+DeliveryAgentRepository <|.. InMemoryDeliveryAgentRepository
+
+class OrderRepository {
+    <<interface>>
+    +save(Order order) Order
+    +findByOrderNumber(String orderNumber) Optional
+    +findAll() List~Order~
+    +findByCustomerId(int customerId) List~Order~
+    +findByRestaurantId(int restaurantId) List~Order~
+    +deleteByOrderNumber(String orderNumber) void
+}
+class InMemoryOrderRepository {
+    -Map orders
+}
+OrderRepository <|.. InMemoryOrderRepository
+
+class PaymentRepository {
+    <<interface>>
+    +save(Payment payment) Payment
+    +findById(String paymentId) Optional
+    +findByOrderNumber(String orderNumber) Optional
+    +findAll() List~Payment~
+}
+class InMemoryPaymentRepository {
+    -Map payments
+}
+PaymentRepository <|.. InMemoryPaymentRepository
+
+class RestaurantRepository {
+    <<interface>>
+    +save(Restaurant restaurant) Restaurant
+    +findById(int id) Optional
+    +findByExactName(String name) Optional
+    +searchByName(String keyword) List~Restaurant~
+    +findAll() List~Restaurant~
+    +deleteById(int id) void
+    +existsById(int id) boolean
+}
+class InMemoryRestaurantRepository {
+    -Map restaurants
+}
+RestaurantRepository <|.. InMemoryRestaurantRepository
+
+class UserRepository {
+    <<interface>>
+    +save(User user) User
+    +findById(int id) Optional
+    +findByEmail(String email) User
+    +findAll() List~User~
+    +deleteById(int id) void
+    +existsById(int id) boolean
+}
+class InMemoryUserRepository {
+    -Map users
+}
+UserRepository <|.. InMemoryUserRepository
+
+class DiscountStrategy {
+    <<interface>>
+    +calculateDiscount(Order order) double
+}
+class FlatDiscount {
+    -double threshold
+    -double discountAmount
+    +calculateDiscount(Order order) double
+}
+class NoDiscount {
+    +calculateDiscount(Order order) double
+}
+class PercentageDiscount {
+    -double threshold
+    -double percentage
+    +calculateDiscount(Order order) double
+}
+DiscountStrategy <|.. FlatDiscount
+DiscountStrategy <|.. NoDiscount
+DiscountStrategy <|.. PercentageDiscount
+
+class PaymentStrategy {
+    <<interface>>
+    +pay(double amount) boolean
+    +getPaymentType() String
+}
+class CashPayment {
+    +pay(double amount) boolean
+    +getPaymentType() String
+}
+class UPIPayment {
+    -String upiId
+    +pay(double amount) boolean
+    +getPaymentType() String
+}
+PaymentStrategy <|.. CashPayment
+PaymentStrategy <|.. UPIPayment
+
+class AuthService {
+    <<interface>>
+    +registerCustomer(String name, String phone, String email, String password, String address) User
+    +registerUser(String name, String phone, String email, String password, Role role) User
+    +login(String email, String password) User
+}
+class AuthServiceImpl {
+    -UserRepository userRepository
+}
+AuthService <|.. AuthServiceImpl
+
+class DeliveryService {
+    <<interface>>
+    +assignOrder(Order order) Optional
+    +completeDelivery(Order order) void
+    +getAvailableAgents() List~DeliveryAgent~
+    +getAllAgents() List~DeliveryAgent~
+}
+class DeliveryServiceImpl {
+    -DeliveryAgentRepository agentRepository
+    -Queue availableAgentsQueue
+}
+DeliveryService <|.. DeliveryServiceImpl
+
+class InvoiceService {
+    <<interface>>
+    +generateInvoice(Order order) String
+}
+class InvoiceServiceImpl {
+    -DateTimeFormatter FORMATTER
+}
+InvoiceService <|.. InvoiceServiceImpl
+
+class OrderService {
+    <<interface>>
+    +placeOrder(int customerId, PaymentStrategy paymentStrategy) Order
+    +assignDeliveryAgent(String orderNumber, DeliveryAgent agent) void
+    +markOrderOutForDelivery(String orderNumber) void
+    +markOrderDelivered(String orderNumber) void
+    +cancelOrder(String orderNumber) void
+    +getOrderById(String orderNumber) Optional
+    +getOrdersByCustomer(int customerId) List~Order~
+    +getAllOrders() List~Order~
+    +getOrdersByStatus(OrderStatus status) List~Order~
+    +getOrdersByDeliveryAgent(int agentId) List~Order~
+}
+class OrderServiceImpl {
+    -OrderRepository orderRepository
+    -UserRepository userRepository
+    -DeliveryAgentRepository agentRepository
+    -DiscountStrategy discountStrategy
+    -double deliveryFee
+    -double taxRate
+    +setDiscountStrategy(DiscountStrategy discountStrategy) void
+}
+OrderService <|.. OrderServiceImpl
+
+class PaymentService {
+    <<interface>>
+    +processPayment(Order order, PaymentStrategy strategy) boolean
+}
+class PaymentServiceImpl {
+    -PaymentRepository paymentRepository
+}
+PaymentService <|.. PaymentServiceImpl
+
+class RestaurantService {
+    <<interface>>
+    +addRestaurant(Restaurant restaurant) Restaurant
+    +updateRestaurant(Restaurant restaurant) Restaurant
+    +removeRestaurant(int restaurantId) void
+    +getRestaurantById(int restaurantId) Optional
+    +getAllRestaurants() List~Restaurant~
+    +getActiveRestaurants() List~Restaurant~
+    +addMenuItem(int restaurantId, FoodItem item) void
+    +updateMenuItem(int restaurantId, FoodItem item) void
+    +removeMenuItem(int restaurantId, String foodItemId) void
+    +getMenu(int restaurantId) List~FoodItem~
+    +searchMenuItems(int restaurantId, String name, FoodCategory category) List~FoodItem~
+    +getMenuItemById(int restaurantId, String foodItemId) Optional
+}
+class RestaurantServiceImpl {
+    -RestaurantRepository restaurantRepository
+}
+RestaurantService <|.. RestaurantServiceImpl
+
+class UserService {
+    <<interface>>
+    +createUser(User user) User
+    +getUserById(int id) Optional
+    +getAllUsers() List~User~
+    +deleteUserById(int id) void
+    +existsById(int id) boolean
+    +getUserByEmail(String email) Optional
+    +getUsersByRole(Role role) List~User~
+    +getAllDeliveryAgents() List~DeliveryAgent~
+    +getAvailableDeliveryAgents() List~DeliveryAgent~
+    +getNextAvailableDeliveryAgent() Optional
+}
+class UserServiceImpl {
+    -UserRepository userRepository
+}
+UserService <|.. UserServiceImpl
+
+AuthServiceImpl --> UserRepository
+DeliveryServiceImpl --> DeliveryAgentRepository
+OrderServiceImpl --> OrderRepository
+OrderServiceImpl --> UserRepository
+OrderServiceImpl --> DeliveryAgentRepository
+OrderServiceImpl --> DiscountStrategy
+PaymentServiceImpl --> PaymentRepository
+RestaurantServiceImpl --> RestaurantRepository
+UserServiceImpl --> UserRepository
+
+class IdGenerator {
+    -AtomicInteger USER_ID
+    -AtomicInteger RESTAURANT_ID
+    -AtomicInteger AGENT_ID
+    -AtomicInteger ORDER_ID
+    -AtomicInteger PAYMENT_ID
+    +nextUserId() int
+    +nextRestaurantId() int
+    +nextAgentId() int
+    +nextOrderNumber() String
+    +nextPaymentId() String
+}
+
+class InputUtil {
+    -Scanner scan
+    +getInt(String prompt) int
+    +getDouble(String prompt) double
+    +getString(String prompt) String
+    +getStringPattern(String prompt, String regex, String errorMsg) String
+    +getChoice(String prompt, int min, int max) int
+    +getUPI(String prompt) String
+}
+
+class Application {
+    +main(String[] args) void
+}
+
+class AdminController {
+    -RestaurantService restaurantService
+    -UserService userService
+    -OrderService orderService
+    +start(Scanner scan, User user) void
+    -manageRestaurants() void
+    -manageMenuItems() void
+    -viewAllUsers() void
+    -viewAllOrders() void
+    -assignDeliveryAgent() void
+    -setDiscountStrategy() void
+}
+
+class CustomerController {
+    -OrderService orderService
+    -PaymentService paymentService
+    -RestaurantService restaurantService
+    +start(Scanner scan, User user) void
+    -viewRestaurants() void
+    -viewMenuAndAddToCart(Customer customer) void
+    -viewCart(Customer customer) void
+    -checkout(Customer customer) void
+    -viewOrderHistory(Customer customer) void
+}
+
+class DeliveryAgentController {
+    -OrderService orderService
+    -DeliveryService deliveryService
+    +start(Scanner scan, User user) void
+    -viewAssignedOrders(DeliveryAgent agent) void
+    -markOutForDelivery(DeliveryAgent agent) void
+    -markDelivered(DeliveryAgent agent) void
+    -viewProfile(DeliveryAgent agent) void
+}
+
+AdminController --> RestaurantService
+AdminController --> UserService
+AdminController --> OrderService
+CustomerController --> OrderService
+CustomerController --> PaymentService
+CustomerController --> RestaurantService
+DeliveryAgentController --> OrderService
+DeliveryAgentController --> DeliveryService
+Application --> AdminController
+Application --> CustomerController
+Application --> DeliveryAgentController

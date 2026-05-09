@@ -1,0 +1,9 @@
+<div>
+  <h1>Parent Component</h1>
+  <input type="text" #inputRef>
+  <button (click)="sendData()">Click Me</button>
+</div>
+{{data}}
+
+<app-child [comingData]="data"></app-child>
+

@@ -1,0 +1,18 @@
+<h1>Element Reference Demo</h1>
+
+<input type="text" #inputReference>
+<button type="submit" (click)="getInputData(inputReference)">Get Input Data</button>
+
+<br><br>
+
+<input type="text" #inputSecondReference>
+<button type="submit" (click)="getInputSecondData()">Send</button>
+
+<br><br>
+
+<!-- Age Calculation -->
+ <h2>Age Calculation</h2>
+ <div>
+  Birthdate: <input type="date" #birthdate> <button type="submit" (click)="calculateAge()" style="margin-left: 20px; margin-right: 20px;">Calculate Age</button>
+  Age: <input type="text" #age>
+ </div>

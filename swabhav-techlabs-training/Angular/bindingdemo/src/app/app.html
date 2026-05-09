@@ -1,0 +1,65 @@
+<!-- interpolation binding -->
+<h1>{{ companyName }} Batch</h1>
+<h4>Hi! {{ name }}</h4>
+
+<!-- <img src="/thread.png" alt="Thread Executor"> -->
+<!-- <img src="{{ image }}" alt="Thread Executor"> -->
+<!-- {{ image }} -->
+
+
+
+<!-- property binding -->
+<img [src]="image" alt="Thread Executor">
+
+<div [hidden]="hidden">
+  <h2>Swabhav Technologies</h2>
+</div>
+
+
+
+<!-- event binding -->
+<!-- <div>
+  <input type="text" (blur) = "changeData($event)">
+</div> -->
+
+<div>
+  <input type="text" (input) = "changeData($event)">
+  <p>{{ str }}</p>
+</div>
+
+
+
+<div *ngIf="str != ''; else elseBlock">
+  <h3>Rahul</h3>
+</div>
+<ng-template #elseBlock>
+  <h3>Vivek</h3>
+</ng-template>
+
+<div *ngFor="let ele of [1,2,3,4,5,6]">
+  <div *ngIf="ele % 2 == 0; else oddBlock">
+     {{ ele }}: Even Number
+  </div>
+  <ng-template #oddBlock>
+     {{ ele }}: Odd Number
+  </ng-template>
+</div>
+
+
+<!-- ngStyle & ngClass -->
+
+<!-- <div [ngClass]="{textColor: true}">
+  <p>I am Engineer</p>
+</div> -->
+
+<div [ngClass]="{textColor: str != ''}">
+  <p>I am Engineer</p>
+</div>
+
+<!-- <div [ngStyle]="{'background-color': 'yellow'}">
+  <p>I am Developer</p>
+</div> -->
+
+<div [ngStyle]="{'background-color': str != '' ? 'green' : 'yellow'}">
+  <p>I am Developer</p>
+</div>

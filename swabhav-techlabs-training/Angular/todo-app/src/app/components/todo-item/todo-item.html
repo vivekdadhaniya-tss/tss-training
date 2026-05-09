@@ -1,0 +1,46 @@
+<div class="todo-item" [class.completed]="todo.completed">
+  <input
+    type="checkbox"
+    [checked]="todo.completed"
+    (change)="toggleTodo()"
+  />
+
+  <!-- <ng-container *ngIf="!editing; else editMode">
+    <span>{{ todo.title }}</span>
+  </ng-container> -->
+  
+  @if(!editing){
+    <span>{{ todo.title }}</span>
+  }
+  @else{
+    <input
+          type="text"
+          [(ngModel)]="editTitle"
+          class="edit-input"
+          (keyup.enter)="saveEdit()"
+          (keyup.escape)="cancelEdit()"
+        />
+  }
+
+  <!-- <ng-template #editMode>
+    <input
+      type="text"
+      [(ngModel)]="editTitle"
+      class="edit-input"
+      (keyup.enter)="saveEdit()"
+      (keyup.escape)="cancelEdit()"
+    />
+  </ng-template> -->
+
+  <div class="actions" *ngIf="!editing; else editActions">
+    <button type="button" (click)="startEdit()">Edit</button>
+    <button type="button" (click)="deleteTodo()">Delete</button>
+  </div>
+
+  <ng-template #editActions>
+    <div class="actions">
+      <button type="button" (click)="saveEdit()">Save</button>
+      <button type="button" (click)="cancelEdit()">Cancel</button>
+    </div>
+  </ng-template>
+</div>

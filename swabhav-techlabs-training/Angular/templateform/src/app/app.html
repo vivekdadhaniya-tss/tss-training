@@ -1,0 +1,56 @@
+<div>
+  <h1>Template Driven Form</h1>
+
+  <form #myForm="ngForm" (ngSubmit)="onSubmit(myForm)">
+
+    <!-- Name -->
+    <label>Name:</label>
+    <input type="text" name="name" ngModel placeholder="Enter your name" />
+    <br><br>
+
+    <!-- Email -->
+    <label>Email:</label>
+    <input type="email" name="email" ngModel placeholder="Enter your email" />
+    <br><br>
+
+    <!-- Country -->
+    <label>Country:</label>
+    <select name="country" ngModel>
+      <option value="">Select</option>
+      <option value="us">United States</option>
+      <option value="ca">Canada</option>
+      <option value="uk">United Kingdom</option>
+    </select>
+    <br><br>
+
+    <!-- Gender -->
+    <label>Gender:</label>
+    <div *ngFor="let gender of genders; let i = index">
+      <input
+        type="radio"
+        [id]="'gender-' + i"
+        name="gender"
+        [value]="gender"
+        ngModel
+      />
+      <label [for]="'gender-' + i">{{ gender }}</label>
+    </div>
+    <br><br>
+
+    <!-- Hobbies -->
+    <label>Hobbies:</label>
+    <div *ngFor="let hobby of hobbiesList; let i = index">
+      <input
+        type="checkbox"
+        [id]="'hobby-' + i"
+        [value]="hobby"
+        (change)="onHobbyChange($event)"
+      />
+      <label [for]="'hobby-' + i">{{ hobby }}</label>
+    </div>
+    <br><br>
+
+    <button type="submit">Submit</button>
+
+  </form>
+</div>

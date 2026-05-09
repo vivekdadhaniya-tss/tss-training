@@ -1,0 +1,26 @@
+.todo-list {
+  max-width: 520px;
+  margin: 0 auto;
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  padding: 24px;
+}
+
+p {
+  text-align: center;
+  color: #aaa;
+  padding: 24px 0;
+  font-size: 0.95rem;
+}
+
+.clear-btn {
+  display: block;
+  margin-top: 16px;
+  width: 100%;
+  padding: 10px;
+  background-color: #fff0f0;
+  color: #cc3333;
+  border: 1px solid #ffcccc;
+  font-weight: 500;
+}
